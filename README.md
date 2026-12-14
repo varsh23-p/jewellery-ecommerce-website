@@ -15,7 +15,7 @@ The project was created to demonstrate practical knowledge of frontend web devel
 * 🔗 Social media links 
 * 🎨 Clean and attractive user interface  
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used 
   
 * **HTML5** – Website structure
 * **CSS3** – Styling and layout
