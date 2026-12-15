@@ -17,7 +17,7 @@ The project was created to demonstrate practical knowledge of frontend web devel
  
 ## 🛠️ Technologies Used 
   
-* **HTML5** – Website structure
+* **HTML5** – Website structure 
 * **CSS3** – Styling and layout
 * **Bootstrap** – Responsive design
 * **JavaScript** – Interactive functionality
